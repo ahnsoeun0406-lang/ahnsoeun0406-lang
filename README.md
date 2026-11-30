@@ -15,7 +15,7 @@
 
 ## 📂 Projects
 - [exchange-compass](https://github.com/ahnsoeun0406-lang/exchange-compass): 교환학생 귀국보고서 데이터로 답변하는 RAG 챗봇
-- [portfolio](https://ahnsoeun0406-lang.github.io/portfolio/): GitHub Pages 개인 포트폴리오
+- [portfolio](https://ahnsoeun0406-lang.github.io/): GitHub Pages 개인 포트폴리오
 
 ## 🔗 Portfolio
-https://ahnsoeun0406-lang.github.io/portfolio/
+https://ahnsoeun0406-lang.github.io/
